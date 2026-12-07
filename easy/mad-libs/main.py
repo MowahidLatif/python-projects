@@ -1,7 +1,5 @@
 import random
 
-
-
 print('hello, welcome to mad libs')
 noun = input('Enter a noun: ')
 verb = input('Enter a verb: ')
@@ -16,6 +14,3 @@ storybank = {
 randomnum = random.randint(1, 3)
 
 print(storybank[randomnum])
-
-
-
