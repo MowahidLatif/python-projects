@@ -5,7 +5,13 @@ randomnum = random.randint(1, 10)
 print('randomnum = ', randomnum)
 
 while True:
-    guess = int(input('Guess the number, its between 1 - 10 '))
+
+    try:
+        guess = int(input('Guess the number, its between 1 - 10 '))
+
+    except ValueError:
+        print("Caught ValueError: Input wasn't a number.")
+        continue
 
     if guess == randomnum:
         print('You got it!')
