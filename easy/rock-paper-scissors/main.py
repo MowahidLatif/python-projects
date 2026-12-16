@@ -29,11 +29,13 @@ while user_score < 5 and bot_score < 5:
 
     if user == bot:
         print("It's a tie!")
+
     elif (user == 'rock' and bot == 'scissor') or \
          (user == 'paper' and bot == 'rock') or \
          (user == 'scissor' and bot == 'paper'):
         user_score += 1
         print('You win this round!')
+        
     else:
         bot_score += 1
         print('Bot wins this round!')
