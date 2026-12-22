@@ -54,11 +54,7 @@ while True:
     print("Your location:",  state["current_room"])
     print("Description:", world[state["current_room"]]["description"])
     response = input("> ").split()
-    print('response = ', response)
     verb, action = str(response[0]), str(response[1])
-
-    print('verb = ', verb)
-    print('action = ', action)
 
     match (verb):
         case 'go':
@@ -82,4 +78,10 @@ while True:
 
         case _:
             print("That is not option... try again")
+
+    print("---------------")
+
+    if state['current_room'] == 'bedroom':
+        print('You won! Game over!')
+        break
 
